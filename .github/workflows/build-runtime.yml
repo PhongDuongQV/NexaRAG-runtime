@@ -14,6 +14,8 @@ jobs:
   windows-x64:
     runs-on: windows-2025
     steps:
+      - name: Check out runtime repository
+        uses: actions/checkout@v4
       - name: Download official PostgreSQL binaries
         shell: pwsh
         run: |
